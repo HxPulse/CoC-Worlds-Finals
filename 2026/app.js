@@ -32,7 +32,7 @@ const housingSpaceSpells = {
 };
 
 const SPELL_MULTIPLIER = 27;
-const DATA_URL = "/api/armies";
+const DATA_URL = "./data.json";
 const CATEGORY_COLORS = { Troop: "#75a7ff", Spell: "#b48cff", Hero: "#ffbd69" };
 
 const $ = id => document.getElementById(id);
