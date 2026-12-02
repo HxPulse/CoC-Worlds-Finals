@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HX - CoC Worlds 2026 - Heroes</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1><center>CoC Worlds 2026 - Hero Network</center></h1>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div class="stat"><div class="value" id="armyCount">—</div><div class="label">Armies included</div></div>
+      <div class="stat"><div class="value" id="nodeCount">—</div><div class="label">Nodes shown</div></div>
+      <div class="stat"><div class="value" id="edgeCount">—</div><div class="label">Connections</div></div>
+      <div class="stat"><div class="value" id="weightTotal">—</div><div class="label">Total edge weight</div></div>
+    </section>
+
+    <section class="controls">
+      <div class="control">
+        <label for="team">Team</label>
+        <select id="team"><option value="all">All teams</option></select>
+      </div>
+      <div class="control">
+        <label for="minStars">Stars</label>
+        <select id="minStars">
+          <option value="1">1+</option>
+          <option value="2">2+</option>
+          <option value="3">3</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="minDestruction">Min destruction: <span id="minDestructionValue">0</span>%</label>
+        <input id="minDestruction" type="range" min="0" max="100" step="1" value="0">
+      </div>
+      <div class="control">
+        <label for="minWeight">Min edge weight: <span id="minWeightValue">0</span></label>
+        <input id="minWeight" type="range" min="0" max="100" step="1" value="0">
+      </div>
+      <div class="control">
+        <label for="minArmies">Min shared armies: <span id="minArmiesValue">1</span></label>
+        <input id="minArmies" type="range" min="1" max="20" step="1" value="1">
+      </div>
+      <div class="control">
+        <label for="search">Find a node</label>
+        <input id="search" type="search" placeholder="e.g. Phoenix">
+      </div>
+      <label class="toggle"><input id="showHeroes" type="checkbox" checked>Heroes</label>
+      <label class="toggle"><input id="showPets" type="checkbox" checked>Pets</label>
+      <label class="toggle"><input id="showEquipment" type="checkbox" checked>Equipment</label>
+      <button id="reset">Reset view</button>
+      <a class="button-link" href="index.html">Army view</a>
+    </section>
+
+    <div id="warning" class="warning" hidden></div>
+
+    <section class="layout">
+      <div class="graph-wrap">
+        <div class="graph-head">
+          <span id="graphStatus" class="status">Loading graph…</span>
+        </div>
+        <div id="network"></div>
+      </div>
+
+      <aside class="side">
+        <h2>How to read this graph</h2>
+        <p><strong>Node size:</strong> sum of all its connections</p>
+        <p><strong>Edge weight:</strong> Destruction/100 × Stars</p>
+        <div class="hint">
+          <h2>Selected node</h2>
+          <div id="details"><p>Click a node for more info</p></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="heroes.js"></script>
+</body>
+</html>

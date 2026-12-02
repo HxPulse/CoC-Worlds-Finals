@@ -1,0 +1,6762 @@
+[
+  {
+    "Team": "MG Esports",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:44",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Monolith Arrow",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Revive Spell": 1,
+      "Poison Spell": 1,
+      "Recall Spell": 1,
+      "Totem Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 2,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 2,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 2,
+      "Yeti": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 79,
+    "Time": "2:03",
+    "Heroes": {
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 3,
+      "Rage Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Dragon": 7,
+      "Baby Dragon": 2,
+      "Rocket Balloon": 3,
+      "Dragon Rider": 5,
+      "Ice Hound": 2,
+      "Sky Wagon": 2,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 2,
+    "Destruction": 85,
+    "Time": "3:00",
+    "Heroes": {
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Royal Champion": [
+        "Electro Boots",
+        "Haste Vial",
+        "Spirit Fox"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Fire Heart",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Invisibility Spell": 8,
+      "Totem Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Minion": 4,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 5,
+      "Inferno Dragon": 5,
+      "Dragon Rider": 8,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Troop Launcher": 2,
+      "Ice Hound": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:33",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 4,
+      "Invisibility Spell": 2,
+      "Totem Spell": 1,
+      "Freeze Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 5,
+      "Wizard": 1,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1,
+      "Siege Barracks": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 2,
+    "Destruction": 78,
+    "Time": "2:23",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Heroic Torch",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 4,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 3,
+      "Wall Breaker": 2,
+      "Balloon": 2,
+      "Wizard": 1,
+      "Healer": 5,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 5,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 2,
+      "Log Launcher": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Rocket Balloon": 3,
+      "Sky Wagon": 2
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:10",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Meteor Staff",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Eternal Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Ice Block Spell": 4,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 1,
+      "Balloon": 17,
+      "Dragon": 5,
+      "Minion": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 2,
+      "Rocket Balloon": 6,
+      "Ice Hound": 3,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 2,
+    "Destruction": 77,
+    "Time": "2:28",
+    "Heroes": {
+      "Royal Champion": [
+        "Haste Vial",
+        "Electro Boots",
+        "Spirit Fox"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Flame Blower",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 5,
+      "Totem Spell": 1,
+      "Rage Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 22,
+      "Dragon": 8,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Battle Blimp": 1,
+      "Ice Golem": 1,
+      "Inferno Dragon": 4,
+      "Siege Barracks": 1,
+      "Ice Hound": 1,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 94,
+    "Time": "3:00",
+    "Heroes": {
+      "Minion Prince": [
+        "Dark Crown",
+        "Dark Orb",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Fireball",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Earthquake Spell": 2,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 32,
+      "Minion": 2,
+      "Valkyrie": 1,
+      "Lava Hound": 3,
+      "Baby Dragon": 2,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 4,
+      "Stone Slammer": 1,
+      "Inferno Dragon": 3,
+      "Headhunter": 1,
+      "Sky Wagon": 1,
+      "Siege Barracks": 1,
+      "Ice Hound": 1,
+      "Flame Flinger": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:32",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Stick Horse",
+        "Diggy"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Rage Gem",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Earthquake Spell": 6,
+      "Invisibility Spell": 1,
+      "Recall Spell": 1,
+      "Freeze Spell": 1,
+      "Totem Spell": 2,
+      "Angry Spell": 1
+    },
+    "Troops": {
+      "Archer": 7,
+      "Balloon": 5,
+      "Healer": 5,
+      "Dragon": 1,
+      "Yeti": 1,
+      "Rocket Balloon": 6,
+      "Ice Golem": 1,
+      "Stone Slammer": 1,
+      "Headhunter": 3,
+      "Super Minion": 11,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Druid": 1,
+      "Furnace": 2,
+      "Minion": 1,
+      "Siege Barracks": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:43",
+    "Heroes": {
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Electro Owl"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 18,
+      "Dragon": 5,
+      "Baby Dragon": 1,
+      "Yeti": 2,
+      "Rocket Balloon": 4,
+      "Ice Hound": 3,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "HTM",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:34",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Healer Puppet",
+        "Giant Arrow",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Earthquake Spell": 4,
+      "Revive Spell": 1,
+      "Totem Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 6,
+      "Giant": 4,
+      "Wall Breaker": 1,
+      "Balloon": 5,
+      "Wizard": 2,
+      "Healer": 5,
+      "Minion": 2,
+      "Super Wall Breaker": 2,
+      "Sneaky Goblin": 2,
+      "Ice Golem": 2,
+      "Headhunter": 2,
+      "Log Launcher": 2,
+      "Flame Flinger": 1,
+      "Ruin Witch": 2,
+      "Thrower": 8,
+      "Troop Launcher": 1,
+      "Rocket Balloon": 1,
+      "Root Rider": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "1:52",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Meteor Staff",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 2,
+      "Rage Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Dragon": 10,
+      "Sneaky Goblin": 1,
+      "Rocket Balloon": 8,
+      "Dragon Rider": 5,
+      "Siege Barracks": 1,
+      "Flame Flinger": 1,
+      "Troop Launcher": 1,
+      "Inferno Dragon": 1,
+      "Sky Wagon": 2
+    }
+  },
+  {
+    "Team": "HTM",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:18",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 5,
+      "Balloon": 4,
+      "Wizard": 2,
+      "Healer": 5,
+      "Minion": 3,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 4,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 3,
+      "Sky Wagon": 2,
+      "Rocket Balloon": 2,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 2,
+    "Destruction": 98,
+    "Time": "3:00",
+    "Heroes": {
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 3,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 19,
+      "Wizard": 1,
+      "Dragon": 5,
+      "Minion": 1,
+      "Baby Dragon": 1,
+      "Yeti": 1,
+      "Rocket Balloon": 5,
+      "Ice Hound": 3,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "HTM",
+    "Stars": 2,
+    "Destruction": 79,
+    "Time": "2:32",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Heroic Torch",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 2,
+      "Freeze Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Wall Breaker": 1,
+      "Balloon": 7,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 4,
+      "Super Bowler": 4,
+      "Headhunter": 2,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 1,
+      "Troop Launcher": 1,
+      "Super Valkyrie": 1,
+      "Siege Barracks": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 2,
+    "Destruction": 65,
+    "Time": "2:44",
+    "Heroes": {
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Angry Jelly"
+      ],
+      "Royal Champion": [
+        "Rocket Spear",
+        "Seeking Shield",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Portal Pendant",
+        "Dark Crown",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 1,
+      "Ice Block Spell": 1,
+      "Totem Spell": 2,
+      "Angry Spell": 1,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 2,
+      "Wizard": 1,
+      "Valkyrie": 1,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Yeti": 1,
+      "Inferno Dragon": 4,
+      "Dragon Rider": 9,
+      "Ice Hound": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "HTM",
+    "Stars": 2,
+    "Destruction": 86,
+    "Time": "2:50",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Heroic Torch",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Poison Spell": 1,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 5,
+      "Recall Spell": 1,
+      "Totem Spell": 2,
+      "Rage Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 5,
+      "Wizard": 2,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 4,
+      "Super Bowler": 4,
+      "Headhunter": 2,
+      "Log Launcher": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Battle Blimp": 1,
+      "Super Valkyrie": 1,
+      "Flame Flinger": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:24",
+    "Heroes": {
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Electro Owl"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 2,
+      "Balloon": 20,
+      "Wizard": 1,
+      "Minion": 3,
+      "Baby Dragon": 2,
+      "Rocket Balloon": 4,
+      "Dragon Rider": 5,
+      "Ice Hound": 2,
+      "Headhunter": 1,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 2
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:32",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Totem Spell": 1,
+      "Freeze Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 3,
+      "Wizard": 2,
+      "Healer": 5,
+      "Valkyrie": 2,
+      "Baby Dragon": 1,
+      "Sneaky Goblin": 3,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1,
+      "Siege Barracks": 1,
+      "Flame Flinger": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:47",
+    "Heroes": {
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Haste Vial",
+        "Electro Boots",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 6,
+      "Totem Spell": 2,
+      "Freeze Spell": 2,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 2,
+      "Giant": 1,
+      "Balloon": 19,
+      "Minion": 2,
+      "Valkyrie": 1,
+      "Lava Hound": 1,
+      "Bowler": 2,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 8,
+      "Ice Golem": 1,
+      "Inferno Dragon": 8,
+      "Sky Wagon": 2,
+      "Ice Hound": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 74,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Unicorn"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Invisibility Spell": 1,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 2,
+      "Ice Block Spell": 3,
+      "Poison Spell": 1,
+      "Totem Spell": 3
+    },
+    "Troops": {
+      "Archer": 4,
+      "Giant": 1,
+      "Wall Breaker": 4,
+      "Balloon": 3,
+      "Healer": 5,
+      "Minion": 3,
+      "Super Barbarian": 5,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 2,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Ruin Witch": 1,
+      "Druid": 1,
+      "Thrower": 9,
+      "Troop Launcher": 3,
+      "Rocket Balloon": 2,
+      "Root Rider": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 2,
+    "Destruction": 95,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Magic Mirror",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Unicorn"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 3,
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 1,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 1
+    },
+    "Troops": {
+      "Archer": 6,
+      "Giant": 11,
+      "Wall Breaker": 3,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 3,
+      "Witch": 4,
+      "Super Wall Breaker": 3,
+      "Yeti": 1,
+      "Ice Golem": 4,
+      "Headhunter": 1,
+      "Super Wizard": 2,
+      "Ruin Witch": 3,
+      "Sky Wagon": 5,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 94,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Healer Puppet",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 1,
+      "Earthquake Spell": 6,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 1,
+      "Totem Spell": 2,
+      "Freeze Spell": 2,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Giant": 2,
+      "Wall Breaker": 3,
+      "Balloon": 3,
+      "Healer": 5,
+      "Minion": 1,
+      "Super Barbarian": 2,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 4,
+      "Headhunter": 1,
+      "Log Launcher": 2,
+      "Ruin Witch": 2,
+      "Thrower": 9,
+      "Troop Launcher": 2,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:47",
+    "Heroes": {
+      "Royal Champion": [
+        "Frost Flake",
+        "Electro Boots",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Eternal Tome",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Fire Heart",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 1,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Invisibility Spell": 2,
+      "Recall Spell": 1,
+      "Ice Block Spell": 2,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Giant": 1,
+      "Balloon": 7,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 4,
+      "Super Wall Breaker": 2,
+      "Battle Blimp": 1,
+      "Sneaky Goblin": 4,
+      "Ice Golem": 3,
+      "Headhunter": 2,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 1,
+      "Root Rider": 4,
+      "Druid": 1,
+      "Troop Launcher": 1,
+      "Super Wizard": 3,
+      "Sky Wagon": 2
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 89,
+    "Time": "2:27",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ],
+      "Royal Champion": [
+        "Rocket Spear",
+        "Seeking Shield",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Crown",
+        "Dark Orb",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Ice Block Spell": 4,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Giant": 1,
+      "Balloon": 4,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 5,
+      "Inferno Dragon": 5,
+      "Dragon Rider": 9,
+      "Sky Wagon": 5
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 2,
+    "Destruction": 98,
+    "Time": "2:59",
+    "Heroes": {
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Poison Lizard"
+      ],
+      "Royal Champion": [
+        "Electro Boots",
+        "Frost Flake",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Freeze Spell": 4,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Totem Spell": 1,
+      "Healing Spell": 1,
+      "Earthquake Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 3,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 2,
+      "Hog Rider": 18,
+      "Valkyrie": 1,
+      "Miner": 16,
+      "Super Wall Breaker": 3,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 4,
+      "Ice Golem": 2,
+      "Siege Barracks": 2,
+      "Headhunter": 2,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 95,
+    "Time": "2:48",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Electro Fangs",
+        "Spirit Fox"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Invisibility Spell": 7,
+      "Totem Spell": 1,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 2,
+      "Giant": 1,
+      "Wizard": 1,
+      "Minion": 1,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 7,
+      "Stone Slammer": 1,
+      "Inferno Dragon": 4,
+      "Dragon Rider": 9,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 3,
+      "Balloon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 97,
+    "Time": "3:00",
+    "Heroes": {
+      "Grand Warden": [
+        "Rage Gem",
+        "Fireball",
+        "Unicorn"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Sneezy"
+      ],
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 5,
+      "Balloon": 6,
+      "Healer": 4,
+      "Super Wall Breaker": 2,
+      "Battle Blimp": 1,
+      "Ice Golem": 2,
+      "Super Witch": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Ruin Witch": 5,
+      "Druid": 1,
+      "Furnace": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Vatic",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:43",
+    "Heroes": {
+      "Royal Champion": [
+        "Electro Boots",
+        "Frost Flake",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Rage Gem",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Earthquake Spell": 4,
+      "Invisibility Spell": 3,
+      "Totem Spell": 2,
+      "Recall Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Wall Breaker": 1,
+      "Balloon": 3,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Super Barbarian": 5,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 2,
+      "Headhunter": 2,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 3,
+      "Root Rider": 4,
+      "Troop Launcher": 1,
+      "Sky Wagon": 3,
+      "Super Valkyrie": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:51",
+    "Heroes": {
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Invisibility Spell": 4,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Archer": 1,
+      "Giant": 1,
+      "Balloon": 9,
+      "Wizard": 2,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 2,
+      "Super Wall Breaker": 1,
+      "Battle Blimp": 1,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Log Launcher": 1,
+      "Apprentice Warden": 1,
+      "Druid": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Vatic",
+    "Stars": 2,
+    "Destruction": 76,
+    "Time": "3:00",
+    "Heroes": {
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Revenge Deck",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Rage Gem",
+        "Diggy"
+      ],
+      "Royal Champion": [
+        "Electro Boots",
+        "Frost Flake",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Earthquake Spell": 5,
+      "Invisibility Spell": 2,
+      "Totem Spell": 2,
+      "Recall Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 5,
+      "Balloon": 4,
+      "Healer": 5,
+      "Minion": 1,
+      "Super Barbarian": 3,
+      "Ice Golem": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 2,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 3,
+      "Root Rider": 5,
+      "Troop Launcher": 1,
+      "Sky Wagon": 3,
+      "Super Valkyrie": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 81,
+    "Time": "2:48",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 3,
+      "Totem Spell": 2,
+      "Healing Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 5,
+      "Giant": 1,
+      "Balloon": 19,
+      "Wizard": 1,
+      "Dragon": 6,
+      "Minion": 4,
+      "Lava Hound": 1,
+      "Baby Dragon": 2,
+      "Battle Blimp": 1,
+      "Yeti": 1,
+      "Rocket Balloon": 4,
+      "Ice Hound": 1,
+      "Troop Launcher": 2,
+      "Sky Wagon": 2,
+      "Inferno Dragon": 2
+    }
+  },
+  {
+    "Team": "Vatic",
+    "Stars": 2,
+    "Destruction": 97,
+    "Time": "3:00",
+    "Heroes": {
+      "Royal Champion": [
+        "Frost Flake",
+        "Electro Boots",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Eternal Tome",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Fire Heart",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Earthquake Spell": 4,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Overgrowth Spell": 1,
+      "Rage Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 5,
+      "Balloon": 5,
+      "Healer": 5,
+      "Minion": 2,
+      "Valkyrie": 2,
+      "Baby Dragon": 1,
+      "Super Barbarian": 4,
+      "Super Giant": 5,
+      "Ice Golem": 1,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 3,
+      "Root Rider": 3,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Wall Breaker": 1,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:11",
+    "Heroes": {
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Portal Pendant",
+        "Meteor Staff",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Healing Spell": 1,
+      "Freeze Spell": 3,
+      "Earthquake Spell": 3,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Overgrowth Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Giant": 1,
+      "Balloon": 2,
+      "Wizard": 1,
+      "Dragon": 10,
+      "Minion": 4,
+      "Baby Dragon": 1,
+      "Yeti": 2,
+      "Rocket Balloon": 3,
+      "Ice Golem": 1,
+      "Ice Hound": 1,
+      "Sky Wagon": 3,
+      "Inferno Dragon": 1,
+      "Super Dragon": 1
+    }
+  },
+  {
+    "Team": "Vatic",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:41",
+    "Heroes": {
+      "Royal Champion": [
+        "Electro Boots",
+        "Frost Flake",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Rage Gem",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Earthquake Spell": 4,
+      "Invisibility Spell": 3,
+      "Totem Spell": 2,
+      "Recall Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 6,
+      "Wall Breaker": 2,
+      "Balloon": 3,
+      "Healer": 5,
+      "Minion": 2,
+      "Super Barbarian": 5,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 2,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 3,
+      "Root Rider": 4,
+      "Troop Launcher": 1,
+      "Sky Wagon": 3,
+      "Super Valkyrie": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:43",
+    "Heroes": {
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Angry Jelly"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 4,
+      "Overgrowth Spell": 1,
+      "Totem Spell": 1,
+      "Freeze Spell": 4
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 21,
+      "Dragon": 4,
+      "Minion": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 5,
+      "Ice Golem": 1,
+      "Ice Hound": 3,
+      "Troop Launcher": 2,
+      "Sky Wagon": 2,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 2,
+    "Destruction": 79,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Monolith Arrow",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Invisibility Spell": 2,
+      "Revive Spell": 1,
+      "Poison Spell": 1,
+      "Recall Spell": 1,
+      "Totem Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 5,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 2,
+      "Minion": 1,
+      "Yeti": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "HTM",
+    "Stars": 1,
+    "Destruction": 81,
+    "Time": "2:47",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Electro Fangs",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Invisibility Spell": 1,
+      "Revive Spell": 3,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 5,
+      "Giant": 1,
+      "Wall Breaker": 3,
+      "Balloon": 5,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 1,
+      "Super Wall Breaker": 2,
+      "Battle Blimp": 1,
+      "Sneaky Goblin": 4,
+      "Ice Golem": 4,
+      "Headhunter": 1,
+      "Log Launcher": 2,
+      "Ruin Witch": 2,
+      "Thrower": 9,
+      "Troop Launcher": 2
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:03",
+    "Heroes": {
+      "Minion Prince": [
+        "Portal Pendant",
+        "Meteor Staff",
+        "Greedy Raven"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Earthquake Spell": 4,
+      "Invisibility Spell": 3,
+      "Totem Spell": 2,
+      "Poison Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 20,
+      "Dragon": 5,
+      "Minion": 4,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 3,
+      "Ice Golem": 1,
+      "Ice Hound": 3,
+      "Headhunter": 2,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Troop Launcher": 2,
+      "Inferno Dragon": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "HTM",
+    "Stars": 2,
+    "Destruction": 89,
+    "Time": "2:39",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 5,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 3,
+      "Valkyrie": 2,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 3,
+      "Sky Wagon": 2,
+      "Rocket Balloon": 2,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 1,
+    "Destruction": 57,
+    "Time": "2:29",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Fireball",
+        "Unicorn"
+      ],
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Fire Heart",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Revive Spell": 1,
+      "Ice Block Spell": 1,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Wall Breaker": 2,
+      "Balloon": 3,
+      "Healer": 5,
+      "Minion": 3,
+      "Baby Dragon": 1,
+      "Super Barbarian": 5,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 2,
+      "Headhunter": 1,
+      "Log Launcher": 2,
+      "Flame Flinger": 1,
+      "Ruin Witch": 1,
+      "Druid": 1,
+      "Thrower": 9,
+      "Troop Launcher": 2,
+      "Rocket Balloon": 2,
+      "Root Rider": 1
+    }
+  },
+  {
+    "Team": "HTM",
+    "Stars": 2,
+    "Destruction": 85,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 3,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1,
+      "Poison Spell": 1,
+      "Totem Spell": 3
+    },
+    "Troops": {
+      "Archer": 1,
+      "Goblin": 1,
+      "Giant": 1,
+      "Wall Breaker": 1,
+      "Balloon": 5,
+      "Healer": 5,
+      "Baby Dragon": 1,
+      "Super Barbarian": 3,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 2,
+      "Headhunter": 2,
+      "Log Launcher": 2,
+      "Ruin Witch": 2,
+      "Thrower": 8,
+      "Troop Launcher": 3,
+      "Furnace": 1,
+      "Minion": 1,
+      "Rocket Balloon": 1,
+      "Root Rider": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:59",
+    "Heroes": {
+      "Royal Champion": [
+        "Haste Vial",
+        "Electro Boots",
+        "Spirit Fox"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Flame Blower",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Invisibility Spell": 7,
+      "Rage Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Archer": 2,
+      "Balloon": 25,
+      "Dragon": 5,
+      "Minion": 4,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 4,
+      "Siege Barracks": 1,
+      "Ice Hound": 3,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "HTM",
+    "Stars": 2,
+    "Destruction": 94,
+    "Time": "3:00",
+    "Heroes": {
+      "Royal Champion": [
+        "Rocket Spear",
+        "Seeking Shield",
+        "Phoenix"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 18,
+      "Dragon": 5,
+      "Baby Dragon": 1,
+      "Yeti": 2,
+      "Rocket Balloon": 4,
+      "Ice Hound": 3,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 2,
+    "Destruction": 96,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Stick Horse",
+        "Poison Lizard"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Rage Gem",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 4,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 3,
+      "Freeze Spell": 2,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 6,
+      "Wall Breaker": 3,
+      "Balloon": 4,
+      "Healer": 5,
+      "Minion": 2,
+      "Rocket Balloon": 8,
+      "Ice Golem": 1,
+      "Stone Slammer": 1,
+      "Headhunter": 3,
+      "Super Minion": 10,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Druid": 2,
+      "Thrower": 1,
+      "Furnace": 2,
+      "Siege Barracks": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 94,
+    "Time": "2:59",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Flame Blower",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 1,
+      "Earthquake Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 2,
+      "Wizard": 1,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Yeti": 1,
+      "Sneaky Goblin": 3,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Vatic",
+    "Stars": 2,
+    "Destruction": 85,
+    "Time": "3:00",
+    "Heroes": {
+      "Royal Champion": [
+        "Electro Boots",
+        "Frost Flake",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Rage Gem",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Earthquake Spell": 5,
+      "Invisibility Spell": 2,
+      "Totem Spell": 2,
+      "Recall Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Archer": 2,
+      "Balloon": 2,
+      "Healer": 5,
+      "Minion": 2,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Barbarian": 5,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 2,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 3,
+      "Root Rider": 4,
+      "Troop Launcher": 1,
+      "Sky Wagon": 3,
+      "Super Valkyrie": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 90,
+    "Time": "2:09",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 2,
+      "Jump Spell": 1,
+      "Freeze Spell": 3,
+      "Invisibility Spell": 2,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 2,
+      "Wizard": 3,
+      "Healer": 5,
+      "Minion": 3,
+      "Valkyrie": 1,
+      "Super Wall Breaker": 3,
+      "Yeti": 1,
+      "Ice Golem": 5,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Troop Launcher": 2,
+      "Sky Wagon": 2,
+      "Goblin": 1,
+      "Rocket Balloon": 3
+    }
+  },
+  {
+    "Team": "Vatic",
+    "Stars": 1,
+    "Destruction": 99,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Earthquake Boots",
+        "Spiky Ball",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Magic Mirror",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Fireball",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Stun Blaster",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 5,
+      "Ice Block Spell": 1,
+      "Totem Spell": 1,
+      "Rage Spell": 2
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 5,
+      "Balloon": 4,
+      "Healer": 5,
+      "Minion": 5,
+      "Hog Rider": 1,
+      "Baby Dragon": 1,
+      "Yeti": 1,
+      "Rocket Balloon": 12,
+      "Ice Golem": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 3,
+      "Super Minion": 3,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Druid": 2,
+      "Stone Slammer": 1,
+      "Super Valkyrie": 1,
+      "Battle Drill": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 72,
+    "Time": "2:41",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Healer Puppet",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 1,
+      "Overgrowth Spell": 1,
+      "Totem Spell": 2,
+      "Recall Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Giant": 1,
+      "Wall Breaker": 2,
+      "Balloon": 3,
+      "Healer": 5,
+      "Super Barbarian": 2,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 3,
+      "Headhunter": 1,
+      "Log Launcher": 2,
+      "Ruin Witch": 2,
+      "Thrower": 9,
+      "Troop Launcher": 2,
+      "Furnace": 1,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "Vatic",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:54",
+    "Heroes": {
+      "Royal Champion": [
+        "Electro Boots",
+        "Frost Flake",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Rage Gem",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 3,
+      "Rage Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 2,
+      "Recall Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Wall Breaker": 2,
+      "Balloon": 3,
+      "Healer": 5,
+      "Minion": 1,
+      "Baby Dragon": 1,
+      "Super Barbarian": 4,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 2,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 3,
+      "Root Rider": 4,
+      "Troop Launcher": 1,
+      "Sky Wagon": 3,
+      "Super Valkyrie": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 88,
+    "Time": "3:00",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ],
+      "Royal Champion": [
+        "Rocket Spear",
+        "Seeking Shield",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Crown",
+        "Dark Orb",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Ice Block Spell": 5,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Giant": 1,
+      "Balloon": 3,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 6,
+      "Inferno Dragon": 4,
+      "Dragon Rider": 9,
+      "Sky Wagon": 5
+    }
+  },
+  {
+    "Team": "Vatic",
+    "Stars": 2,
+    "Destruction": 87,
+    "Time": "2:50",
+    "Heroes": {
+      "Royal Champion": [
+        "Frost Flake",
+        "Electro Boots",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Eternal Tome",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Earthquake Spell": 4,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Overgrowth Spell": 1,
+      "Rage Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 6,
+      "Balloon": 4,
+      "Healer": 5,
+      "Minion": 3,
+      "Valkyrie": 1,
+      "Baby Dragon": 2,
+      "Super Barbarian": 3,
+      "Super Giant": 4,
+      "Ice Golem": 2,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 3,
+      "Root Rider": 3,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Wall Breaker": 1,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:23",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Electro Fangs",
+        "Spirit Fox"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Invisibility Spell": 8,
+      "Totem Spell": 1,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 3,
+      "Minion": 2,
+      "Lava Hound": 1,
+      "Baby Dragon": 2,
+      "Yeti": 1,
+      "Rocket Balloon": 5,
+      "Ice Golem": 1,
+      "Stone Slammer": 1,
+      "Inferno Dragon": 3,
+      "Dragon Rider": 9,
+      "Flame Flinger": 1,
+      "Sky Wagon": 3,
+      "Balloon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:49",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Stun Blaster",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 2,
+      "Freeze Spell": 3,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Giant": 3,
+      "Balloon": 6,
+      "Wizard": 3,
+      "Healer": 5,
+      "Minion": 2,
+      "Super Wall Breaker": 1,
+      "Yeti": 1,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Rocket Balloon": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 2
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 75,
+    "Time": "2:49",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Healing Tome",
+        "Eternal Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Ice Block Spell": 5,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Wizard": 1,
+      "Minion": 2,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 7,
+      "Inferno Dragon": 3,
+      "Dragon Rider": 10,
+      "Balloon": 1,
+      "Sky Wagon": 2
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:10",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Giant Arrow",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Meteor Staff",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 3,
+      "Rage Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Balloon": 3,
+      "Dragon": 10,
+      "Sneaky Goblin": 4,
+      "Rocket Balloon": 5,
+      "Dragon Rider": 5,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 3,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 98,
+    "Time": "2:32",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 2,
+      "Poison Spell": 1,
+      "Invisibility Spell": 5,
+      "Totem Spell": 1,
+      "Freeze Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 3,
+      "Wizard": 2,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1,
+      "Siege Barracks": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 2,
+    "Destruction": 77,
+    "Time": "2:13",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 2,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Wall Breaker": 2,
+      "Balloon": 6,
+      "Wizard": 2,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Super Wall Breaker": 2,
+      "Yeti": 1,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Minion": 1,
+      "Rocket Balloon": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 2
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 82,
+    "Time": "2:46",
+    "Heroes": {
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 3,
+      "Rage Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 5,
+      "Dragon": 7,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 4,
+      "Dragon Rider": 5,
+      "Ice Hound": 2,
+      "Sky Wagon": 2,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 2,
+    "Destruction": 69,
+    "Time": "2:51",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Invisibility Spell": 1,
+      "Overgrowth Spell": 1,
+      "Ice Block Spell": 3,
+      "Totem Spell": 2,
+      "Revive Spell": 2
+    },
+    "Troops": {
+      "Barbarian": 3,
+      "Archer": 2,
+      "Giant": 1,
+      "Wall Breaker": 2,
+      "Balloon": 8,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 1,
+      "Super Wall Breaker": 2,
+      "Yeti": 1,
+      "Sneaky Goblin": 3,
+      "Ice Golem": 4,
+      "Log Launcher": 1,
+      "Battle Drill": 1,
+      "Ruin Witch": 1,
+      "Thrower": 8,
+      "Troop Launcher": 1,
+      "Wall Wrecker": 2,
+      "Root Rider": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:53",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Diggy"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 3,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 1,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Giant": 3,
+      "Wall Breaker": 6,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 5,
+      "Super Barbarian": 3,
+      "Super Wall Breaker": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 2,
+      "Flame Flinger": 1,
+      "Ruin Witch": 1,
+      "Druid": 1,
+      "Thrower": 9,
+      "Troop Launcher": 1,
+      "Minion": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 1,
+      "Ice Golem": 1,
+      "Log Launcher": 1,
+      "Root Rider": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 2,
+    "Destruction": 81,
+    "Time": "2:32",
+    "Heroes": {
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Electro Owl"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Greedy Raven"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Sneezy"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Totem Spell": 1,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 18,
+      "Wizard": 1,
+      "Dragon": 5,
+      "Minion": 3,
+      "Baby Dragon": 1,
+      "Yeti": 2,
+      "Rocket Balloon": 3,
+      "Ice Hound": 3,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 90,
+    "Time": "2:58",
+    "Heroes": {
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 4,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 1,
+      "Balloon": 9,
+      "Wizard": 2,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 2,
+      "Super Wall Breaker": 1,
+      "Battle Blimp": 1,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Apprentice Warden": 1,
+      "Druid": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 2,
+    "Destruction": 97,
+    "Time": "2:51",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Giant Arrow",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Earthquake Spell": 1,
+      "Recall Spell": 1,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1,
+      "Ice Block Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 1,
+      "Balloon": 8,
+      "Healer": 4,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Lava Hound": 1,
+      "Rocket Balloon": 3,
+      "Ice Golem": 3,
+      "Inferno Dragon": 8,
+      "Dragon Rider": 3,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 90,
+    "Time": "3:00",
+    "Heroes": {
+      "Grand Warden": [
+        "Rage Gem",
+        "Fireball",
+        "Unicorn"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Sneezy"
+      ],
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 5,
+      "Balloon": 6,
+      "Healer": 4,
+      "Super Wall Breaker": 2,
+      "Battle Blimp": 1,
+      "Ice Golem": 2,
+      "Super Witch": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Ruin Witch": 5,
+      "Druid": 1,
+      "Furnace": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 1,
+    "Destruction": 80,
+    "Time": "2:40",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Giant Arrow",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Unicorn"
+      ],
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 1,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 2,
+      "Recall Spell": 1,
+      "Skeleton Spell": 1,
+      "Overgrowth Spell": 1,
+      "Totem Spell": 1
+    },
+    "Troops": {
+      "Archer": 1,
+      "Giant": 8,
+      "Wall Breaker": 1,
+      "Balloon": 3,
+      "Wizard": 1,
+      "Healer": 4,
+      "Witch": 2,
+      "Bowler": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 5,
+      "Headhunter": 1,
+      "Super Wizard": 2,
+      "Ruin Witch": 4,
+      "Sky Wagon": 5,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:50",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Electro Fangs",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Invisibility Spell": 2,
+      "Revive Spell": 2,
+      "Totem Spell": 3,
+      "Poison Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Giant": 2,
+      "Wall Breaker": 3,
+      "Balloon": 5,
+      "Wizard": 2,
+      "Healer": 4,
+      "Super Barbarian": 3,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 2,
+      "Siege Barracks": 1,
+      "Ruin Witch": 2,
+      "Thrower": 10,
+      "Troop Launcher": 3,
+      "Rocket Balloon": 2,
+      "Log Launcher": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:40",
+    "Heroes": {
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Angry Jelly"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Haste Vial",
+        "Electro Boots",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Earthquake Spell": 1,
+      "Invisibility Spell": 8,
+      "Totem Spell": 2,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 2,
+      "Balloon": 23,
+      "Minion": 2,
+      "Lava Hound": 1,
+      "Bowler": 6,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 6,
+      "Ice Golem": 1,
+      "Inferno Dragon": 8,
+      "Sky Wagon": 2,
+      "Dragon Rider": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 80,
+    "Time": "2:32",
+    "Heroes": {
+      "Royal Champion": [
+        "Rocket Spear",
+        "Seeking Shield",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 7,
+      "Wizard": 2,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 1,
+      "Yeti": 3,
+      "Ice Golem": 2,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 3,
+      "Minion": 2,
+      "Log Launcher": 2
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 1,
+    "Destruction": 93,
+    "Time": "2:39",
+    "Heroes": {
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Poison Lizard"
+      ],
+      "Royal Champion": [
+        "Electro Boots",
+        "Frost Flake",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 2,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 2,
+      "Healing Spell": 1,
+      "Earthquake Spell": 2
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 3,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 1,
+      "Hog Rider": 18,
+      "Valkyrie": 1,
+      "Miner": 16,
+      "Super Wall Breaker": 3,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 4,
+      "Ice Golem": 2,
+      "Siege Barracks": 2,
+      "Headhunter": 2,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 80,
+    "Time": "2:45",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ],
+      "Archer Queen": [
+        "Invisibility Vial",
+        "Monolith Arrow",
+        "Spirit Fox"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Crown",
+        "Dark Orb",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 2,
+      "Freeze Spell": 3,
+      "Invisibility Spell": 2,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1,
+      "Skeleton Spell": 1,
+      "Ice Block Spell": 3
+    },
+    "Troops": {
+      "Archer": 2,
+      "Minion": 1,
+      "Lava Hound": 2,
+      "Baby Dragon": 2,
+      "Yeti": 1,
+      "Rocket Balloon": 4,
+      "Super Dragon": 6,
+      "Furnace": 1,
+      "Sky Wagon": 1,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 83,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Rocket Backpack",
+        "Flame Blower",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 1,
+      "Earthquake Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Archer": 2,
+      "Balloon": 5,
+      "Wizard": 1,
+      "Healer": 5,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Yeti": 1,
+      "Ice Golem": 2,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:32",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Meteor Staff",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Eternal Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Ice Block Spell": 4,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 1,
+      "Balloon": 23,
+      "Dragon": 5,
+      "Minion": 6,
+      "Valkyrie": 1,
+      "Baby Dragon": 2,
+      "Rocket Balloon": 2,
+      "Ice Hound": 3,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 85,
+    "Time": "2:34",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Heroic Torch",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 2,
+      "Invisibility Spell": 3,
+      "Poison Spell": 1,
+      "Recall Spell": 1,
+      "Totem Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Giant": 1,
+      "Wall Breaker": 2,
+      "Balloon": 5,
+      "Wizard": 3,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 4,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 2,
+      "Sky Wagon": 2,
+      "Rocket Balloon": 3
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:50",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 4,
+      "Invisibility Spell": 2,
+      "Totem Spell": 1,
+      "Freeze Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 5,
+      "Valkyrie": 3,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 2,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1,
+      "Siege Barracks": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 1,
+    "Destruction": 93,
+    "Time": "2:48",
+    "Heroes": {
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Invisibility Spell": 8,
+      "Totem Spell": 1,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Archer": 3,
+      "Giant": 1,
+      "Wizard": 2,
+      "Minion": 1,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 6,
+      "Stone Slammer": 1,
+      "Inferno Dragon": 5,
+      "Dragon Rider": 9,
+      "Log Launcher": 1,
+      "Sky Wagon": 2,
+      "Siege Barracks": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:56",
+    "Heroes": {
+      "Minion Prince": [
+        "Dark Crown",
+        "Dark Orb",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Electro Fangs",
+        "Spirit Fox"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Invisibility Spell": 6,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Giant": 1,
+      "Balloon": 2,
+      "Wizard": 1,
+      "Minion": 2,
+      "Baby Dragon": 2,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 4,
+      "Ice Golem": 1,
+      "Stone Slammer": 1,
+      "Inferno Dragon": 6,
+      "Dragon Rider": 9,
+      "Flame Flinger": 1,
+      "Siege Barracks": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 82,
+    "Time": "2:08",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Giant Arrow",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Dark Orb",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Skeleton Spell": 1,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 3,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Dragon": 8,
+      "Baby Dragon": 1,
+      "Sneaky Goblin": 4,
+      "Ice Golem": 2,
+      "Dragon Rider": 4,
+      "Ice Hound": 2,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:31",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Invisibility Spell": 3,
+      "Overgrowth Spell": 1,
+      "Totem Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Archer": 3,
+      "Goblin": 1,
+      "Balloon": 21,
+      "Wizard": 1,
+      "Dragon": 5,
+      "Minion": 3,
+      "Baby Dragon": 2,
+      "Rocket Balloon": 4,
+      "Ice Hound": 3,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 1,
+      "Battle Blimp": 1,
+      "Stone Slammer": 1,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "CB7",
+    "Stars": 2,
+    "Destruction": 75,
+    "Time": "2:22",
+    "Heroes": {
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Portal Pendant",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Royal Champion": [
+        "Rocket Spear",
+        "Seeking Shield",
+        "Phoenix"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 4,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 21,
+      "Dragon": 5,
+      "Minion": 2,
+      "Baby Dragon": 2,
+      "Rocket Balloon": 5,
+      "Ice Hound": 3,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 3,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:45",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Monolith Arrow",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 1,
+      "Revive Spell": 1,
+      "Poison Spell": 1,
+      "Recall Spell": 1,
+      "Totem Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Giant": 1,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 2,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 2,
+      "Yeti": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:31",
+    "Heroes": {
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Haste Vial",
+        "Electro Boots",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Invisibility Spell": 8,
+      "Totem Spell": 3,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 3,
+      "Balloon": 22,
+      "Minion": 2,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 11,
+      "Inferno Dragon": 8,
+      "Sky Wagon": 2,
+      "Ice Hound": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 2,
+    "Destruction": 86,
+    "Time": "2:35",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Magic Mirror",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Unicorn"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 1,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 2,
+      "Totem Spell": 3,
+      "Ice Block Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 3,
+      "Wizard": 1,
+      "Healer": 5,
+      "Super Barbarian": 3,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 3,
+      "Siege Barracks": 2,
+      "Headhunter": 1,
+      "Log Launcher": 2,
+      "Ruin Witch": 2,
+      "Thrower": 10,
+      "Troop Launcher": 1,
+      "Minion": 1,
+      "Rocket Balloon": 2
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:50",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Unicorn"
+      ],
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 3
+    },
+    "Troops": {
+      "Archer": 3,
+      "Giant": 8,
+      "Wall Breaker": 3,
+      "Balloon": 6,
+      "Wizard": 1,
+      "Healer": 3,
+      "Witch": 4,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 5,
+      "Ice Golem": 4,
+      "Headhunter": 1,
+      "Super Wizard": 2,
+      "Ruin Witch": 3,
+      "Sky Wagon": 5,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 2,
+    "Destruction": 79,
+    "Time": "2:31",
+    "Heroes": {
+      "Barbarian King": [
+        "Stick Horse",
+        "Giant Gauntlet",
+        "Angry Jelly"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Giant Arrow",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Unicorn"
+      ],
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Earthquake Spell": 4,
+      "Invisibility Spell": 1,
+      "Overgrowth Spell": 1,
+      "Totem Spell": 3,
+      "Poison Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 4,
+      "Giant": 1,
+      "Wall Breaker": 3,
+      "Balloon": 5,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Barbarian": 4,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Headhunter": 2,
+      "Log Launcher": 3,
+      "Ruin Witch": 1,
+      "Thrower": 8,
+      "Troop Launcher": 1,
+      "Rocket Balloon": 1,
+      "Root Rider": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 2,
+    "Destruction": 91,
+    "Time": "3:00",
+    "Heroes": {
+      "Royal Champion": [
+        "Frost Flake",
+        "Electro Boots",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Eternal Tome",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Recall Spell": 1,
+      "Totem Spell": 3,
+      "Lightning Spell": 1,
+      "Earthquake Spell": 3
+    },
+    "Troops": {
+      "Archer": 4,
+      "Giant": 1,
+      "Balloon": 7,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 4,
+      "Super Wall Breaker": 1,
+      "Battle Blimp": 1,
+      "Ice Golem": 3,
+      "Headhunter": 2,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 1,
+      "Root Rider": 4,
+      "Druid": 1,
+      "Troop Launcher": 1,
+      "Furnace": 1,
+      "Super Wizard": 3,
+      "Sky Wagon": 2
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 2,
+    "Destruction": 79,
+    "Time": "3:00",
+    "Heroes": {
+      "Royal Champion": [
+        "Haste Vial",
+        "Electro Boots",
+        "Spirit Fox"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Dark Crown",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Fire Heart",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Earthquake Spell": 1,
+      "Invisibility Spell": 9,
+      "Totem Spell": 1,
+      "Freeze Spell": 3,
+      "Poison Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 17,
+      "Dragon": 9,
+      "Minion": 3,
+      "Valkyrie": 1,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 7,
+      "Ice Golem": 1,
+      "Siege Barracks": 1,
+      "Log Launcher": 1,
+      "Inferno Dragon": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 2,
+    "Destruction": 95,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 2,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Invisibility Spell": 2,
+      "Totem Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 5,
+      "Wall Breaker": 1,
+      "Balloon": 2,
+      "Wizard": 2,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 5,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Barbarian": 1,
+      "Rocket Balloon": 3,
+      "Stone Slammer": 1,
+      "Log Launcher": 1
+    }
+  },
+  {
+    "Team": "MG Esports",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:53",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Stick Horse",
+        "Diggy"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Rage Gem",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 6,
+      "Invisibility Spell": 1,
+      "Recall Spell": 1,
+      "Freeze Spell": 2,
+      "Skeleton Spell": 1,
+      "Totem Spell": 1
+    },
+    "Troops": {
+      "Archer": 6,
+      "Wall Breaker": 2,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 5,
+      "Yeti": 1,
+      "Rocket Balloon": 8,
+      "Ice Golem": 1,
+      "Stone Slammer": 1,
+      "Headhunter": 3,
+      "Super Minion": 7,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Druid": 2,
+      "Furnace": 1,
+      "Miner": 1,
+      "Super Miner": 2,
+      "Siege Barracks": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:25",
+    "Heroes": {
+      "Grand Warden": [
+        "Rage Gem",
+        "Fireball",
+        "Unicorn"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Sneezy"
+      ],
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 2,
+      "Totem Spell": 4,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 5,
+      "Balloon": 6,
+      "Healer": 4,
+      "Super Wall Breaker": 2,
+      "Battle Blimp": 1,
+      "Ice Golem": 2,
+      "Super Witch": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Ruin Witch": 5,
+      "Druid": 1,
+      "Furnace": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:14",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Healer Puppet",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Barbarian King": [
+        "Stick Horse",
+        "Giant Gauntlet",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Invisibility Spell": 1,
+      "Recall Spell": 1,
+      "Ice Block Spell": 2,
+      "Totem Spell": 4,
+      "Revive Spell": 2
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 5,
+      "Giant": 2,
+      "Wall Breaker": 8,
+      "Balloon": 6,
+      "Healer": 5,
+      "Minion": 1,
+      "Super Wall Breaker": 1,
+      "Sneaky Goblin": 1,
+      "Ice Golem": 3,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Battle Drill": 1,
+      "Ruin Witch": 1,
+      "Thrower": 11,
+      "Troop Launcher": 1,
+      "Wall Wrecker": 2,
+      "Rocket Balloon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:59",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Heroic Torch",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 2,
+      "Freeze Spell": 1,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 3,
+      "Totem Spell": 3,
+      "Poison Spell": 1,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 8,
+      "Wizard": 3,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Druid": 1,
+      "Troop Launcher": 1,
+      "Super Valkyrie": 1,
+      "Log Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 2,
+    "Destruction": 88,
+    "Time": "1:46",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Action Figure",
+        "Giant Arrow",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Meteor Staff",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 3,
+      "Rage Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Dragon": 10,
+      "Sneaky Goblin": 1,
+      "Rocket Balloon": 8,
+      "Dragon Rider": 5,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 3,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:28",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 4,
+      "Totem Spell": 1,
+      "Healing Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 21,
+      "Dragon": 6,
+      "Minion": 4,
+      "Baby Dragon": 2,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 5,
+      "Ice Hound": 2,
+      "Troop Launcher": 2,
+      "Sky Wagon": 2,
+      "Inferno Dragon": 2
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 2,
+    "Destruction": 76,
+    "Time": "2:26",
+    "Heroes": {
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 20,
+      "Wizard": 1,
+      "Dragon": 5,
+      "Minion": 2,
+      "Baby Dragon": 1,
+      "Yeti": 1,
+      "Rocket Balloon": 4,
+      "Ice Hound": 3,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 89,
+    "Time": "2:37",
+    "Heroes": {
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Healer Puppet",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Crown",
+        "Dark Orb",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 2,
+      "Freeze Spell": 3,
+      "Invisibility Spell": 2,
+      "Recall Spell": 1,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 1,
+      "Balloon": 3,
+      "Healer": 2,
+      "Dragon": 8,
+      "Minion": 3,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 4,
+      "Dragon Rider": 4,
+      "Sky Wagon": 5,
+      "Inferno Dragon": 1,
+      "Super Dragon": 1
+    }
+  },
+  {
+    "Team": "Fuching",
+    "Stars": 2,
+    "Destruction": 95,
+    "Time": "2:54",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Electro Fangs",
+        "Spirit Fox"
+      ],
+      "Royal Champion": [
+        "Rocket Spear",
+        "Seeking Shield",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Healing Tome",
+        "Eternal Tome",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Dark Crown",
+        "Dark Orb",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Invisibility Spell": 6,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Giant": 1,
+      "Wizard": 1,
+      "Valkyrie": 1,
+      "Lava Hound": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 4,
+      "Ice Golem": 1,
+      "Inferno Dragon": 3,
+      "Dragon Rider": 10,
+      "Sky Wagon": 2,
+      "Balloon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 1,
+    "Destruction": 70,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Heroic Torch",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 2,
+      "Jump Spell": 1,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 3,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 2,
+      "Valkyrie": 2,
+      "Baby Dragon": 1,
+      "Sneaky Goblin": 3,
+      "Ice Golem": 4,
+      "Siege Barracks": 2,
+      "Super Bowler": 4,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Druid": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Battle Blimp": 1,
+      "Super Valkyrie": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:25",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Giant Arrow",
+        "Sneezy"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Unicorn"
+      ],
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 1,
+      "Freeze Spell": 4,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 1,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 6,
+      "Giant": 6,
+      "Balloon": 3,
+      "Wizard": 1,
+      "Healer": 3,
+      "Witch": 3,
+      "Yeti": 1,
+      "Rocket Balloon": 4,
+      "Ice Golem": 4,
+      "Headhunter": 1,
+      "Super Wizard": 2,
+      "Ruin Witch": 3,
+      "Root Rider": 2,
+      "Sky Wagon": 5,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:27",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Heroic Torch",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 2,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 5,
+      "Balloon": 4,
+      "Wizard": 2,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 4,
+      "Super Valkyrie": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 2,
+    "Destruction": 92,
+    "Time": "3:00",
+    "Heroes": {
+      "Royal Champion": [
+        "Frost Flake",
+        "Electro Boots",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Monolith Arrow",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Eternal Tome",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 1,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Skeleton Spell": 1,
+      "Recall Spell": 1,
+      "Totem Spell": 2,
+      "Invisibility Spell": 2,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Giant": 1,
+      "Balloon": 7,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 1,
+      "Valkyrie": 4,
+      "Super Wall Breaker": 2,
+      "Battle Blimp": 1,
+      "Sneaky Goblin": 4,
+      "Ice Golem": 3,
+      "Headhunter": 2,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Ruin Witch": 1,
+      "Root Rider": 4,
+      "Druid": 1,
+      "Troop Launcher": 1,
+      "Super Wizard": 3,
+      "Sky Wagon": 2
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:32",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Invisibility Spell": 4,
+      "Totem Spell": 1,
+      "Freeze Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 1,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 5,
+      "Valkyrie": 2,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1,
+      "Siege Barracks": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:53",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Giant Arrow",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Diggy"
+      ],
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 1,
+      "Rage Spell": 2,
+      "Freeze Spell": 2,
+      "Earthquake Spell": 2,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 1,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 2,
+      "Archer": 2,
+      "Wall Breaker": 1,
+      "Balloon": 4,
+      "Wizard": 2,
+      "Healer": 5,
+      "Minion": 4,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 6,
+      "Super Bowler": 4,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 2,
+      "Sneaky Goblin": 1,
+      "Rocket Balloon": 4
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 89,
+    "Time": "2:36",
+    "Heroes": {
+      "Minion Prince": [
+        "Dark Crown",
+        "Dark Orb",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Eternal Tome",
+        "Sneezy"
+      ],
+      "Barbarian King": [
+        "Giant Gauntlet",
+        "Stick Horse",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 3,
+      "Freeze Spell": 2,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 1,
+      "Totem Spell": 2,
+      "Poison Spell": 2,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 33,
+      "Minion": 2,
+      "Baby Dragon": 2,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 5,
+      "Stone Slammer": 1,
+      "Ice Hound": 4,
+      "Sky Wagon": 1,
+      "Inferno Dragon": 1,
+      "Siege Barracks": 1,
+      "Flame Flinger": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:23",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Fireball",
+        "Unicorn"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 2,
+      "Totem Spell": 3,
+      "Jump Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Giant": 2,
+      "Wall Breaker": 2,
+      "Balloon": 3,
+      "Wizard": 1,
+      "Healer": 4,
+      "Witch": 3,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Rocket Balloon": 4,
+      "Ice Golem": 6,
+      "Headhunter": 1,
+      "Ruin Witch": 4,
+      "Sky Wagon": 5,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:38",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 2,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 4,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Archer": 3,
+      "Goblin": 1,
+      "Balloon": 23,
+      "Wizard": 1,
+      "Dragon": 5,
+      "Minion": 3,
+      "Lava Hound": 1,
+      "Baby Dragon": 2,
+      "Rocket Balloon": 4,
+      "Ice Hound": 2,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 1,
+      "Battle Blimp": 1,
+      "Stone Slammer": 1,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "RPG",
+    "Stars": 2,
+    "Destruction": 76,
+    "Time": "2:44",
+    "Heroes": {
+      "Dragon Duke": [
+        "Flame Blower",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Poison Lizard"
+      ],
+      "Royal Champion": [
+        "Electro Boots",
+        "Frost Flake",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 2,
+      "Totem Spell": 3,
+      "Healing Spell": 1,
+      "Earthquake Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 3,
+      "Wizard": 1,
+      "Healer": 5,
+      "Minion": 3,
+      "Hog Rider": 7,
+      "Valkyrie": 1,
+      "Bowler": 2,
+      "Miner": 15,
+      "Super Wall Breaker": 2,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 4,
+      "Ice Golem": 2,
+      "Siege Barracks": 2,
+      "Headhunter": 2,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Barbarian": 1,
+      "Yeti": 3,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:29",
+    "Heroes": {
+      "Grand Warden": [
+        "Rage Gem",
+        "Fireball",
+        "Unicorn"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Sneezy"
+      ],
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 4,
+      "Wall Breaker": 1,
+      "Balloon": 7,
+      "Healer": 4,
+      "Super Wall Breaker": 2,
+      "Battle Blimp": 1,
+      "Ice Golem": 2,
+      "Super Witch": 2,
+      "Siege Barracks": 1,
+      "Log Launcher": 1,
+      "Ruin Witch": 5,
+      "Druid": 1,
+      "Furnace": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 98,
+    "Time": "3:00",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Meteor Staff",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Healing Tome",
+        "Eternal Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 1,
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Ice Block Spell": 4,
+      "Totem Spell": 2,
+      "Overgrowth Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Wizard": 1,
+      "Dragon": 8,
+      "Minion": 2,
+      "Baby Dragon": 1,
+      "Yeti": 1,
+      "Rocket Balloon": 8,
+      "Dragon Rider": 4,
+      "Ice Hound": 1,
+      "Balloon": 1,
+      "Sky Wagon": 2
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:26",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Healer Puppet",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Earthquake Spell": 5,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 1,
+      "Totem Spell": 3,
+      "Recall Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Giant": 2,
+      "Wall Breaker": 2,
+      "Balloon": 5,
+      "Wizard": 1,
+      "Healer": 4,
+      "Super Barbarian": 4,
+      "Super Wall Breaker": 3,
+      "Ice Golem": 2,
+      "Siege Barracks": 1,
+      "Ruin Witch": 2,
+      "Thrower": 9,
+      "Troop Launcher": 3,
+      "Furnace": 1,
+      "Rocket Balloon": 2,
+      "Log Launcher": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:15",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Totem Spell": 1,
+      "Freeze Spell": 2,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 5,
+      "Wizard": 1,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Super Wall Breaker": 2,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1,
+      "Siege Barracks": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 81,
+    "Time": "2:36",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Heroic Torch",
+        "Eternal Tome",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Invisibility Spell": 4,
+      "Poison Spell": 1,
+      "Recall Spell": 1,
+      "Totem Spell": 1
+    },
+    "Troops": {
+      "Giant": 1,
+      "Balloon": 8,
+      "Wizard": 2,
+      "Healer": 5,
+      "Baby Dragon": 1,
+      "Yeti": 1,
+      "Ice Golem": 4,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Super Valkyrie": 1,
+      "Log Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 94,
+    "Time": "2:31",
+    "Heroes": {
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Rocket Backpack",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Overgrowth Spell": 2,
+      "Totem Spell": 3,
+      "Rage Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Dragon": 7,
+      "Baby Dragon": 2,
+      "Rocket Balloon": 3,
+      "Dragon Rider": 5,
+      "Ice Hound": 2,
+      "Sky Wagon": 2,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 76,
+    "Time": "2:53",
+    "Heroes": {
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Portal Pendant",
+        "Meteor Staff",
+        "Greedy Raven"
+      ]
+    },
+    "Spells": {
+      "Healing Spell": 1,
+      "Freeze Spell": 3,
+      "Earthquake Spell": 3,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 2,
+      "Overgrowth Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Giant": 1,
+      "Balloon": 2,
+      "Dragon": 10,
+      "Minion": 2,
+      "Baby Dragon": 3,
+      "Rocket Balloon": 6,
+      "Ice Golem": 1,
+      "Ice Hound": 1,
+      "Sky Wagon": 3,
+      "Inferno Dragon": 1,
+      "Super Dragon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:36",
+    "Heroes": {
+      "Minion Prince": [
+        "Meteor Staff",
+        "Dark Orb",
+        "Phoenix"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Electro Fangs",
+        "Spirit Fox"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Healing Tome",
+        "Sneezy"
+      ],
+      "Archer Queen": [
+        "Giant Arrow",
+        "Healer Puppet",
+        "Frosty"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Skeleton Spell": 1,
+      "Invisibility Spell": 7,
+      "Totem Spell": 1,
+      "Rage Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 3,
+      "Balloon": 2,
+      "Dragon": 9,
+      "Minion": 2,
+      "Valkyrie": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 9,
+      "Ice Golem": 2,
+      "Dragon Rider": 2,
+      "Ice Hound": 1,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 1,
+      "Battle Blimp": 1,
+      "Siege Barracks": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 90,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Unicorn"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 3,
+      "Totem Spell": 3,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 3,
+      "Wall Breaker": 3,
+      "Balloon": 8,
+      "Healer": 4,
+      "Valkyrie": 1,
+      "Super Wall Breaker": 1,
+      "Yeti": 1,
+      "Ice Golem": 2,
+      "Super Witch": 2,
+      "Log Launcher": 1,
+      "Ruin Witch": 4,
+      "Druid": 1,
+      "Troop Launcher": 1,
+      "Furnace": 1,
+      "Sky Wagon": 3,
+      "Super Valkyrie": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:30",
+    "Heroes": {
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ],
+      "Minion Prince": [
+        "Dark Orb",
+        "Meteor Staff",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Eternal Tome",
+        "Sneezy"
+      ],
+      "Royal Champion": [
+        "Electro Boots",
+        "Haste Vial",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Earthquake Spell": 1,
+      "Invisibility Spell": 6,
+      "Ice Block Spell": 1,
+      "Totem Spell": 1,
+      "Rage Spell": 1,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 23,
+      "Dragon": 6,
+      "Minion": 5,
+      "Lava Hound": 1,
+      "Baby Dragon": 2,
+      "Inferno Dragon": 2,
+      "Siege Barracks": 1,
+      "Ice Hound": 2,
+      "Flame Flinger": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 2
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 83,
+    "Time": "3:00",
+    "Heroes": {
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 3,
+      "Invisibility Spell": 4,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 1,
+      "Giant": 1,
+      "Balloon": 8,
+      "Wizard": 2,
+      "Healer": 5,
+      "Valkyrie": 2,
+      "Super Wall Breaker": 1,
+      "Battle Blimp": 1,
+      "Yeti": 1,
+      "Ice Golem": 3,
+      "Siege Barracks": 1,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Apprentice Warden": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 97,
+    "Time": "2:24",
+    "Heroes": {
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Angry Jelly"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Invisibility Spell": 3,
+      "Totem Spell": 1,
+      "Jump Spell": 1,
+      "Recall Spell": 1
+    },
+    "Troops": {
+      "Archer": 1,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 5,
+      "Valkyrie": 4,
+      "Baby Dragon": 1,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Flame Flinger": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1,
+      "Super Valkyrie": 1,
+      "Siege Barracks": 1,
+      "Log Launcher": 1,
+      "Super Yeti": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 2,
+    "Destruction": 86,
+    "Time": "3:00",
+    "Heroes": {
+      "Grand Warden": [
+        "Rage Gem",
+        "Fireball",
+        "Unicorn"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Sneezy"
+      ],
+      "Barbarian King": [
+        "Snake Bracelet",
+        "Spiky Ball",
+        "Frosty"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 1,
+      "Totem Spell": 4,
+      "Overgrowth Spell": 2
+    },
+    "Troops": {
+      "Archer": 4,
+      "Balloon": 7,
+      "Wizard": 1,
+      "Healer": 4,
+      "Super Wall Breaker": 1,
+      "Battle Blimp": 1,
+      "Ice Golem": 2,
+      "Super Witch": 2,
+      "Siege Barracks": 1,
+      "Headhunter": 1,
+      "Log Launcher": 1,
+      "Ruin Witch": 5,
+      "Druid": 1,
+      "Furnace": 1,
+      "Super Valkyrie": 1,
+      "Troop Launcher": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:25",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Totem Spell": 4,
+      "Earthquake Spell": 2,
+      "Overgrowth Spell": 1
+    },
+    "Troops": {
+      "Barbarian": 1,
+      "Archer": 3,
+      "Goblin": 1,
+      "Balloon": 23,
+      "Wizard": 1,
+      "Dragon": 5,
+      "Minion": 3,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 4,
+      "Ice Hound": 3,
+      "Log Launcher": 1,
+      "Flame Flinger": 1,
+      "Sky Wagon": 1,
+      "Battle Blimp": 1,
+      "Stone Slammer": 1,
+      "Inferno Dragon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:44",
+    "Heroes": {
+      "Royal Champion": [
+        "Seeking Shield",
+        "Rocket Spear",
+        "Phoenix"
+      ],
+      "Minion Prince": [
+        "Meteor Staff",
+        "Portal Pendant",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Fireball",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Electro Fangs",
+        "Stun Blaster",
+        "Electro Owl"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 4,
+      "Earthquake Spell": 3,
+      "Invisibility Spell": 2,
+      "Totem Spell": 3,
+      "Healing Spell": 1,
+      "Poison Spell": 1
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 23,
+      "Dragon": 6,
+      "Minion": 4,
+      "Baby Dragon": 2,
+      "Battle Blimp": 1,
+      "Rocket Balloon": 4,
+      "Ice Hound": 2,
+      "Troop Launcher": 2,
+      "Sky Wagon": 2,
+      "Inferno Dragon": 2
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 96,
+    "Time": "3:00",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Spirit Fox"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Rage Gem",
+        "Life Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Revenge Deck",
+        "Rocket Backpack",
+        "Phoenix"
+      ]
+    },
+    "Spells": {
+      "Lightning Spell": 4,
+      "Freeze Spell": 1,
+      "Earthquake Spell": 1,
+      "Ice Block Spell": 2,
+      "Totem Spell": 3,
+      "Poison Spell": 1,
+      "Invisibility Spell": 1,
+      "Revive Spell": 1
+    },
+    "Troops": {
+      "Archer": 4,
+      "Giant": 4,
+      "Wall Breaker": 3,
+      "Balloon": 5,
+      "Healer": 5,
+      "Minion": 2,
+      "Baby Dragon": 1,
+      "Super Barbarian": 5,
+      "Sneaky Goblin": 3,
+      "Ice Golem": 2,
+      "Headhunter": 1,
+      "Log Launcher": 2,
+      "Flame Flinger": 1,
+      "Ruin Witch": 1,
+      "Thrower": 9,
+      "Troop Launcher": 1,
+      "Rocket Balloon": 1,
+      "Super Valkyrie": 1,
+      "Sky Wagon": 1
+    }
+  },
+  {
+    "Team": "Tribe",
+    "Stars": 3,
+    "Destruction": 100,
+    "Time": "2:35",
+    "Heroes": {
+      "Barbarian King": [
+        "Spiky Ball",
+        "Snake Bracelet",
+        "Frosty"
+      ],
+      "Archer Queen": [
+        "Monolith Arrow",
+        "Action Figure",
+        "Greedy Raven"
+      ],
+      "Grand Warden": [
+        "Eternal Tome",
+        "Heroic Torch",
+        "Poison Lizard"
+      ],
+      "Dragon Duke": [
+        "Stun Blaster",
+        "Electro Fangs",
+        "Spirit Fox"
+      ]
+    },
+    "Spells": {
+      "Rage Spell": 3,
+      "Freeze Spell": 1,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Recall Spell": 1,
+      "Totem Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Balloon": 6,
+      "Wizard": 2,
+      "Healer": 5,
+      "Valkyrie": 1,
+      "Baby Dragon": 2,
+      "Super Wall Breaker": 1,
+      "Ice Golem": 3,
+      "Super Bowler": 5,
+      "Headhunter": 1,
+      "Apprentice Warden": 1,
+      "Troop Launcher": 3,
+      "Minion": 2,
+      "Yeti": 2,
+      "Log Launcher": 2
+    }
+  },
+  {
+    "Team": "Zoos",
+    "Stars": 2,
+    "Destruction": 90,
+    "Time": "2:55",
+    "Heroes": {
+      "Barbarian King": [
+        "Giant Gauntlet",
+        "Stick Horse",
+        "Phoenix"
+      ],
+      "Archer Queen": [
+        "Magic Mirror",
+        "Action Figure",
+        "Frosty"
+      ],
+      "Grand Warden": [
+        "Life Gem",
+        "Rage Gem",
+        "Sneezy"
+      ],
+      "Dragon Duke": [
+        "Fire Heart",
+        "Revenge Deck",
+        "Angry Jelly"
+      ]
+    },
+    "Spells": {
+      "Freeze Spell": 2,
+      "Poison Spell": 1,
+      "Invisibility Spell": 3,
+      "Overgrowth Spell": 1,
+      "Ice Block Spell": 1,
+      "Totem Spell": 2,
+      "Revive Spell": 2
+    },
+    "Troops": {
+      "Archer": 2,
+      "Goblin": 4,
+      "Giant": 2,
+      "Wall Breaker": 3,
+      "Balloon": 4,
+      "Wizard": 1,
+      "Healer": 5,
+      "Super Barbarian": 3,
+      "Sneaky Goblin": 3,
+      "Siege Barracks": 1,
+      "Headhunter": 1,
+      "Flame Flinger": 1,
+      "Ruin Witch": 1,
+      "Root Rider": 2,
+      "Druid": 1,
+      "Thrower": 9,
+      "Troop Launcher": 1,
+      "Minion": 1,
+      "Baby Dragon": 1,
+      "Rocket Balloon": 1,
+      "Ice Golem": 1,
+      "Log Launcher": 1,
+      "Sky Wagon": 1
+    }
+  }
+]
