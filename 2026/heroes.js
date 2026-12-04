@@ -1,7 +1,7 @@
 "use strict";
 
 /* ---------- Config ---------- */
-const DATA_URL = "/api/armies";
+const DATA_URL = "./data.json";
 const CATEGORY_COLORS = { Hero: "#ffbd69", Equipment: "#75a7ff", Pet: "#b48cff" };
 
 const $ = id => document.getElementById(id);
