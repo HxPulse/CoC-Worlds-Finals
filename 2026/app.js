@@ -276,7 +276,7 @@ function showNodeDetails(id) {
   if (s.category === "Hero" && s.equipment.size) {
     const top = [...s.equipment.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6)
       .map(([name, count]) => `<li>${escapeHtml(name)} — ${count}×</li>`).join("");
-    equipment = `<p><strong>Most used equipment</strong></p><ol>${top}</ol>`;
+    equipment = `<p><strong>Most used equipments & pets</strong></p><ol>${top}</ol>`;
   }
 
   $("details").innerHTML = `

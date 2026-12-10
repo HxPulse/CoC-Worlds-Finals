@@ -88,7 +88,7 @@ function getFilters() {
     categories: {
       Hero: $("showHeroes").checked,
       Pet: $("showPets").checked,
-      Equipment: $("showEquipment").checked
+      Equipment: $("showEquipments").checked
     }
   };
 }
@@ -229,7 +229,7 @@ function showNodeDetails(id) {
     const otherNode = nodesDS.get(other);
     if (otherNode) groups[otherNode._stats.category].push({ name: other, weight: e.value, armies: e._armies });
   }
-  const titles = { Hero: "Played with", Equipment: "Equipment", Pet: "Pets" };
+  const titles = { Hero: "Played with", Equipment: "Equipments", Pet: "Pets" };
   const sections = Object.entries(groups)
     .filter(([, list]) => list.length)
     .map(([category, list]) => {
@@ -249,7 +249,7 @@ function resetView() {
   $("minStars").value = $("minStars").options[0].value;
   ["minDestruction", "minWeight", "minArmies"].forEach(id => { $(id).value = $(id).defaultValue; });
   $("search").value = "";
-  ["showHeroes", "showPets", "showEquipment"].forEach(id => { $(id).checked = true; });
+  ["showHeroes", "showPets", "showEquipments"].forEach(id => { $(id).checked = true; });
   selectedNode = null;
   $("details").innerHTML = "<p>Click a node to see its usage and strongest connections.</p>";
   buildGraph();
@@ -273,7 +273,7 @@ network.on("click", params => {
 
 ["minStars", "minDestruction", "minWeight", "minArmies"]
   .forEach(id => $(id).addEventListener("input", buildGraph));
-["team", "showHeroes", "showPets", "showEquipment"]
+["team", "showHeroes", "showPets", "showEquipments"]
   .forEach(id => $(id).addEventListener("change", buildGraph));
 $("reset").addEventListener("click", resetView);
 
