@@ -319,8 +319,17 @@ network.on("click", params => {
 ["minStars", "minDestruction", "minNodeWeight", "minArmies"]
   .forEach(id => $(id).addEventListener("input", buildGraph));
 
-// Dropdown and checkboxes: rebuild when changed.
-["team", "showTroops", "showSpells", "showHeroes"]
+// Team selection: reset sliders to their minimum values.
+$("team").addEventListener("change", () => {
+  ["minDestruction", "minNodeWeight", "minArmies"].forEach(id => {
+    const slider = $(id);
+    slider.value = slider.min;
+  });
+  buildGraph();
+});
+
+// Other filters
+["showTroops", "showSpells", "showHeroes"]
   .forEach(id => $(id).addEventListener("change", buildGraph));
 
 // Reset button.
